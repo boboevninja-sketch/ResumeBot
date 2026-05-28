@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ResumeBot": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
